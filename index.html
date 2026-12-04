@@ -3,423 +3,110 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>दावत-ए-वलिमा · कलिम ❤ मुस्कान</title>
+<title>दावत-ए-वलिमा · कलिम & मुस्कान</title>
 <meta name="description" content="पठाण परिवार की तरफ से आपको दावत-ए-वलिमा का निमंत्रण · जुम्मा, ११ डिसेंबर २०२६">
-<meta property="og:title" content="दावत-ए-वलिमा · कलिम ❤ मुस्कान">
+<meta property="og:title" content="दावत-ए-वलिमा · कलिम & मुस्कान">
 <meta property="og:description" content="जुम्मा, ११ डिसेंबर २०२६ · शाम ६ से ९ तक · साई सागर मंगल कार्यालय, खंडाळा">
-<meta name="theme-color" content="#073D32">
+<meta name="theme-color" content="#89947B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amita:wght@700&family=Cinzel:wght@500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
-<style>
-/* =====================================================================
-   Dawat-e-Walima · Royal Mughal theme
-   ===================================================================== */
-:root{
-  --emerald:#073D32;
-  --emerald-deep:#052B23;
-  --emerald-soft:#0C4A3D;
-  --gold:#C5A059;
-  --gold-light:#E3C98F;
-  --gold-dark:#9C7A38;
-  --gold-grad:linear-gradient(180deg,#E3C98F 0%,#C5A059 55%,#A8843F 100%);
-  --ivory:#FFF9EE;
-  --ivory-2:#F7EEDC;
-  --maroon:#7C263E;
-  --blush:#D99AA5;
-  --text:#30251D;
-  --muted:#6B5A45;
-
-  --f-title:"Rozha One",serif;
-  --f-names:"Amita",serif;
-  --f-arabic:"Amiri",serif;
-  --f-body:"Tiro Devanagari Hindi",serif;
-  --f-ui:"Noto Sans Devanagari",system-ui,sans-serif;
-  --f-latin:"Cinzel",serif;
-
-  --radius:18px;
-  --shadow:0 14px 34px rgba(0,0,0,.28);
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-html,body{overflow-x:hidden}
-body{
-  font-family:var(--f-body);color:var(--text);line-height:1.9;
-  background:var(--emerald-deep);
-  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
-}
-body.locked{overflow:hidden;height:100vh}
-img,svg,iframe{max-width:100%}
-
-/* ---------- Background: emerald with subtle Mughal jaali ---------- */
-.page{
-  position:relative;max-width:620px;margin:0 auto;min-height:100vh;
-  background-color:var(--emerald);
-  background-image:
-    radial-gradient(ellipse at 50% 0%,rgba(197,160,89,.14),transparent 55%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23C5A059' stroke-width='.8' opacity='.16'%3E%3Cpath d='M18.7 0h26.6L64 18.7v26.6L45.3 64H18.7L0 45.3V18.7z'/%3E%3Cpath d='M32 14l5.3 12.7L50 32l-12.7 5.3L32 50l-5.3-12.7L14 32l12.7-5.3z'/%3E%3Ccircle cx='32' cy='32' r='3'/%3E%3C/g%3E%3C/svg%3E");
-  background-size:auto,64px 64px;
-  box-shadow:0 0 80px rgba(0,0,0,.45);
-}
-section{position:relative;padding:28px 20px}
-
-/* ---------- Pearl ivory paper ---------- */
-.paper{
-  position:relative;color:var(--text);
-  background-color:var(--ivory);
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .45 0 0 0 0 .3 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
-    linear-gradient(180deg,var(--ivory) 0%,var(--ivory-2) 100%);
-  border:1.5px solid var(--gold);
-  border-radius:var(--radius);
-  box-shadow:var(--shadow);
-  padding:44px 24px 36px;
-  text-align:center;
-}
-/* inner second gold line = premium double border */
-.paper::before{
-  content:"";position:absolute;inset:7px;border:1px solid rgba(197,160,89,.75);
-  border-radius:calc(var(--radius) - 6px);pointer-events:none;
-}
-/* Mughal arch top */
-.arch{border-radius:300px 300px var(--radius) var(--radius)/220px 220px var(--radius) var(--radius);padding-top:70px}
-.arch::before{border-radius:300px 300px 12px 12px/214px 214px 12px 12px}
-.finial{position:absolute;left:50%;top:-30px;transform:translateX(-50%);width:34px;height:44px}
-
-/* gold floral corners */
-.corner{position:absolute;width:58px;height:58px;pointer-events:none;opacity:.9}
-.corner.tl{left:10px;top:10px}
-.corner.tr{right:10px;top:10px;transform:scaleX(-1)}
-.corner.bl{left:10px;bottom:10px;transform:scaleY(-1)}
-.corner.br{right:10px;bottom:10px;transform:scale(-1,-1)}
-
-/* ---------- Typography ---------- */
-.arabic{font-family:var(--f-arabic);direction:rtl;line-height:1.9;color:var(--gold-dark)}
-.bism-ar{font-size:clamp(28px,8vw,38px);font-weight:700}
-.bism-hi{font-family:var(--f-ui);font-size:14px;letter-spacing:.4px;color:var(--muted);margin-top:2px}
-.title{
-  font-family:var(--f-title);font-weight:400;
-  font-size:clamp(34px,10vw,50px);line-height:1.35;margin:16px 0 4px;white-space:nowrap;
-  background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 1px 0 rgba(48,37,29,.18));
-}
-.ornament{display:block;width:180px;height:22px;margin:14px auto}
-.ornament-sm{width:130px}
-
-.names{margin:8px 0 6px}
-.name{
-  font-family:var(--f-names);font-weight:700;color:var(--emerald);
-  font-size:clamp(46px,14vw,66px);line-height:1.45;
-  display:inline-flex;align-items:flex-start;gap:6px;
-}
-.qual{font-family:var(--f-latin);font-size:13px;font-weight:600;letter-spacing:1.5px;color:var(--gold-dark);margin-top:.9em}
-.amp{display:flex;align-items:center;justify-content:center;gap:14px;margin:2px 0}
-.amp::before,.amp::after{content:"";width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
-.amp::after{transform:scaleX(-1)}
-.heart{color:var(--maroon);font-size:26px;line-height:1}
-.join{font-family:var(--f-body);font-size:21px;color:var(--maroon);margin:6px 0}
-
-.date-chip{
-  display:inline-block;margin-top:14px;padding:12px 22px;border-radius:14px;
-  background:var(--emerald);color:var(--ivory);
-  font-family:var(--f-ui);font-weight:600;font-size:17px;line-height:1.6;
-  box-shadow:0 0 0 1px var(--gold),0 0 0 4px var(--ivory),0 0 0 5px rgba(197,160,89,.7);
-}
-.date-chip small{display:block;font-weight:400;font-size:14px;color:var(--gold-light)}
-
-p.body{font-family:var(--f-body);font-size:18px;line-height:2;color:var(--text);letter-spacing:.15px;word-spacing:1px}
-.crescent{width:34px;height:34px;display:block;margin:0 auto 10px}
-
-/* ---------- Section headings ---------- */
-.label{
-  display:inline-flex;align-items:center;gap:10px;margin-bottom:16px;
-  font-family:var(--f-title);font-weight:400;font-size:24px;line-height:1.5;color:var(--maroon);
-}
-.label::before,.label::after{content:"✦";font-size:12px;color:var(--gold)}
-.on-dark{color:var(--gold-light)}
-
-/* ---------- Event + venue ---------- */
-.events{display:grid;gap:44px;padding-top:40px}
-.event .icon{width:40px;height:40px;display:block;margin:0 auto 6px}
-.event .when{font-family:var(--f-ui);font-weight:700;font-size:21px;line-height:1.6;color:var(--emerald)}
-.event .sub{font-family:var(--f-ui);font-size:15.5px;color:var(--muted);line-height:1.7}
-.event .time{
-  display:inline-block;margin-top:10px;padding:6px 18px;border-radius:30px;
-  font-family:var(--f-ui);font-weight:600;font-size:18px;color:var(--maroon);
-  background:rgba(124,38,62,.07);border:1px solid rgba(124,38,62,.25);
-}
-.event .place{font-family:var(--f-ui);font-weight:700;font-size:21px;line-height:1.55;color:var(--emerald)}
-.map{margin:18px 0 4px;border-radius:12px;overflow:hidden;border:1.5px solid var(--gold);box-shadow:0 0 0 4px var(--ivory),0 0 0 5px rgba(197,160,89,.6)}
-.map iframe{display:block;width:100%;height:230px;border:0}
-
-/* ---------- Buttons ---------- */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  min-height:48px;margin-top:16px;padding:10px 24px;border-radius:40px;
-  font-family:var(--f-ui);font-weight:600;font-size:16px;line-height:1.4;text-decoration:none;cursor:pointer;
-  color:var(--ivory);background:var(--emerald);border:1.5px solid var(--gold);
-  box-shadow:0 6px 16px rgba(7,61,50,.25);
-  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
-  -webkit-tap-highlight-color:transparent;
-}
-.btn:hover,.btn:focus-visible{transform:translateY(-1px);background:var(--emerald-soft);box-shadow:0 10px 22px rgba(7,61,50,.3)}
-.btn svg{width:18px;height:18px;flex:none}
-.btn.gold{background:var(--gold-grad);color:var(--emerald-deep);border-color:var(--gold-dark)}
-.btn-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.btn-row .btn{margin-top:0}
-
-/* ---------- Countdown ---------- */
-.countdown{text-align:center}
-.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:400px;margin:0 auto}
-.count div{
-  padding:12px 4px 8px;border-radius:12px;background:var(--ivory);
-  border:1.5px solid var(--gold);box-shadow:0 6px 14px rgba(0,0,0,.2);
-}
-.count b{display:block;font-family:var(--f-ui);font-weight:700;font-size:clamp(24px,7vw,32px);line-height:1.3;color:var(--emerald)}
-.count span{font-family:var(--f-ui);font-size:13.5px;color:var(--muted)}
-
-/* ---------- Hosts ---------- */
-.hosts{list-style:none;font-family:var(--f-body);font-size:17.5px;line-height:1.75;color:var(--text)}
-.hosts li{padding:9px 4px}
-.hosts li + li{border-top:1px solid transparent;border-image:linear-gradient(90deg,transparent,rgba(197,160,89,.6),transparent) 1}
-.hosts .lead{font-size:19px;color:var(--emerald)}
-.hosts .lead small{display:block;font-family:var(--f-ui);font-size:14px;color:var(--muted)}
-.family{font-family:var(--f-title);font-weight:400;font-size:clamp(22px,6.5vw,27px);line-height:1.6;color:var(--maroon);margin-top:18px}
-.masjid{font-family:var(--f-ui);font-size:15.5px;color:var(--gold-dark);margin-top:6px}
-
-/* ---------- Closing + footer ---------- */
-.closing{text-align:center;padding-bottom:40px}
-.closing .arabic{font-size:clamp(28px,8vw,36px);color:var(--gold-light)}
-.closing p{font-family:var(--f-ui);font-size:16px;color:#E9DFC6;margin:4px 0 20px;line-height:1.8}
-footer{
-  text-align:center;padding:34px 20px 48px;background:var(--emerald-deep);
-  border-top:1px solid rgba(197,160,89,.5);color:#DCD1B6;font-family:var(--f-ui);font-size:15px;line-height:1.8
-}
-footer svg{width:54px;height:54px;display:block;margin:0 auto 10px}
-footer b{display:block;font-family:var(--f-title);font-weight:400;font-size:22px;color:var(--gold-light);margin-top:4px}
-
-/* ---------- Lanterns ---------- */
-.lanterns{position:relative;height:120px;margin-bottom:-58px;pointer-events:none;z-index:2}
-.lantern{position:absolute;top:0;transform-origin:top center;animation:sway 6s ease-in-out infinite}
-.lantern svg{display:block;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
-@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
-
-/* ---------- Intro: palace doors ---------- */
-#intro{
-  position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;
-  perspective:1600px;background:var(--emerald-deep);
-}
-.door{
-  position:absolute;top:0;bottom:0;width:50%;
-  background-color:var(--ivory);
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23C5A059' stroke-width='1' opacity='.55'%3E%3Cpath d='M18.7 0h26.6L64 18.7v26.6L45.3 64H18.7L0 45.3V18.7z'/%3E%3Cpath d='M32 14l5.3 12.7L50 32l-12.7 5.3L32 50l-5.3-12.7L14 32l12.7-5.3z'/%3E%3Ccircle cx='32' cy='32' r='3'/%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(180deg,var(--ivory),var(--ivory-2));
-  background-size:64px 64px,100% 100%;
-  transition:transform 1.7s cubic-bezier(.6,.05,.3,1);
-}
-.door::after{
-  content:"";position:absolute;inset:16px;border:1.5px solid var(--gold);
-  border-radius:260px 260px 6px 6px/180px 180px 6px 6px;
-  box-shadow:inset 0 0 0 6px rgba(255,249,238,.85),inset 0 0 0 7px rgba(197,160,89,.7);
-}
-.door.left{left:0;transform-origin:left center;box-shadow:inset -1px 0 0 var(--gold-dark)}
-.door.right{right:0;transform-origin:right center;box-shadow:inset 1px 0 0 var(--gold-dark)}
-#intro.open .door.left{transform:rotateY(-108deg)}
-#intro.open .door.right{transform:rotateY(108deg)}
-#intro.open{pointer-events:none;background:transparent;transition:background .8s ease .6s}
-#intro.gone{display:none}
-#intro .lanterns{position:absolute;top:0;left:0;right:0;margin:0}
-
-.seal{position:relative;z-index:2;text-align:center;cursor:pointer;transition:opacity .6s ease,transform .6s ease;-webkit-tap-highlight-color:transparent;padding:0 16px}
-#intro.open .seal{opacity:0;transform:scale(.9)}
-.seal .arabic{font-size:28px;margin-bottom:14px}
-.medallion{
-  width:150px;height:150px;margin:0 auto;border-radius:50%;
-  background:radial-gradient(circle at 38% 32%,#FFFDF7,var(--ivory-2) 72%);
-  display:flex;align-items:center;justify-content:center;
-  box-shadow:0 0 0 2px var(--gold),0 0 0 8px var(--ivory),0 0 0 9px rgba(197,160,89,.7),0 16px 34px rgba(0,0,0,.3);
-}
-.medallion svg{width:84px;height:84px}
-.seal .tap{
-  display:inline-flex;flex-direction:column;align-items:center;margin-top:26px;padding:12px 28px;border-radius:40px;
-  background:var(--emerald);color:var(--gold-light);border:1.5px solid var(--gold);
-  font-family:var(--f-ui);font-weight:600;font-size:18px;line-height:1.5;box-shadow:0 10px 24px rgba(0,0,0,.3);
-}
-.seal .tap small{font-weight:400;font-size:13.5px;color:#E3DAC2}
-
-/* ---------- Petals ---------- */
-.petal{
-  position:fixed;top:-30px;z-index:60;pointer-events:none;width:13px;height:17px;
-  border-radius:70% 0 70% 0;opacity:.92;animation:fall linear forwards;
-}
-.petal.m{background:radial-gradient(circle at 30% 30%,#A8455F,var(--maroon))}
-.petal.b{background:radial-gradient(circle at 30% 30%,#F3C9D0,var(--blush))}
-@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--rot));opacity:.6}}
-
-/* ---------- Music ---------- */
-#music{
-  position:fixed;right:16px;bottom:16px;z-index:40;width:48px;height:48px;border-radius:50%;
-  border:1.5px solid var(--gold);background:var(--emerald);color:var(--gold-light);font-size:20px;
-  display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.35);
-}
-
-/* ---------- Reveal on scroll (gentle) ---------- */
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
-.reveal.in{opacity:1;transform:none}
-
-/* ---------- Responsive ---------- */
-@media (min-width:640px){
-  section{padding:34px 36px}
-  .paper{padding:52px 40px 42px}
-  .arch{padding-top:80px}
-}
-@media (min-width:900px){
-  body{background:
-    radial-gradient(ellipse at center,#0A4A3D 0%,var(--emerald-deep) 70%)}
-}
-@media (max-width:360px){
-  section{padding:24px 14px}
-  .paper{padding:40px 16px 30px}
-  .corner{width:42px;height:42px}
-  .title{white-space:normal}
-}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .reveal{opacity:1;transform:none}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amita:wght@400;700&family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+Devanagari:wght@400;500;600&family=Pinyon+Script&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/emboss.svg">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body class="locked">
 
-<!-- ================= SVG library ================= -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <defs>
-    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#E3C98F"/><stop offset=".55" stop-color="#C5A059"/><stop offset="1" stop-color="#A8843F"/>
-    </linearGradient>
-  </defs>
-  <symbol id="rose" viewBox="0 0 100 100">
-    <g fill="url(#gold)" stroke="#8A6A2A" stroke-width=".8">
-      <path d="M50 52c-9 0-16-7-16-15 0-6 4-11 9-13-1 3 1 6 4 6-3-5 1-11 7-10 6 1 9 7 7 12 3 0 5-3 5-6 4 3 6 7 6 11 0 8-8 15-22 15z"/>
-      <path d="M43 34c3-3 9-3 12 1M45 40c4-2 9-1 11 3" fill="none"/>
-      <path d="M50 52c-1 12 0 22 2 34" fill="none" stroke-width="2.4"/>
-      <path d="M51 66c-7-6-17-6-22-1 6 5 15 6 22 1z"/>
-      <path d="M52 74c6-6 16-7 21-2-6 5-15 6-21 2z"/>
-    </g>
-  </symbol>
-  <symbol id="lantern" viewBox="0 0 40 96">
-    <line x1="20" y1="0" x2="20" y2="20" stroke="#C5A059" stroke-width="1.3"/>
-    <path d="M20 20l9 8H11z" fill="url(#gold)"/>
-    <path d="M11 28h18l4 9v26l-4 9H11l-4-9V37z" fill="#2A2018" stroke="url(#gold)" stroke-width="1.6"/>
-    <path d="M13 37h14v26H13z" fill="#F2D58C" opacity=".85"/>
-    <path d="M20 37v26M13 50h14" stroke="#2A2018" stroke-width="1.3"/>
-    <path d="M11 72h18l-4 7H15z" fill="url(#gold)"/>
-    <circle cx="20" cy="84" r="2.6" fill="url(#gold)"/>
-    <path d="M20 87v6" stroke="#C5A059" stroke-width="1.2"/>
-  </symbol>
-  <symbol id="crescent" viewBox="0 0 40 40">
-    <path d="M25 5a15.5 15.5 0 1 0 10 25A12.5 12.5 0 1 1 25 5z" fill="url(#gold)"/>
-    <path d="M29.5 12.5l1.5 3.2 3.5.4-2.6 2.4.7 3.5-3.1-1.8-3.1 1.8.7-3.5-2.6-2.4 3.5-.4z" fill="url(#gold)"/>
-  </symbol>
-  <symbol id="dome" viewBox="0 0 40 40">
-    <path d="M20 3v4" stroke="url(#gold)" stroke-width="1.6"/>
-    <circle cx="20" cy="9" r="1.8" fill="url(#gold)"/>
-    <path d="M8 26c0-8 5-12 12-15 7 3 12 7 12 15z" fill="url(#gold)"/>
-    <rect x="6" y="26" width="28" height="10" rx="1" fill="url(#gold)"/>
-    <path d="M17 36v-5a3 3 0 0 1 6 0v5z" fill="#FFF9EE"/>
-  </symbol>
-  <symbol id="finial" viewBox="0 0 34 44">
-    <path d="M17 0v6" stroke="#C5A059" stroke-width="1.5"/>
-    <circle cx="17" cy="8" r="2.4" fill="url(#gold)"/>
-    <path d="M17 11c-6 6-10 10-10 16a10 10 0 0 0 20 0c0-6-4-10-10-16z" fill="url(#gold)" stroke="#8A6A2A" stroke-width=".6"/>
-    <path d="M8 38h18" stroke="#C5A059" stroke-width="2"/>
-  </symbol>
-  <symbol id="corner" viewBox="0 0 60 60">
-    <g fill="none" stroke="#C5A059" stroke-width="1.2" stroke-linecap="round">
-      <path d="M2 40V12a10 10 0 0 1 10-10h28"/>
-      <path d="M8 34c0-14 8-24 24-26"/>
-      <path d="M14 22c4-1 7-4 8-8M22 14c-1 4 1 8 5 9M14 22c1 4 4 6 8 6"/>
-    </g>
-    <g fill="#C5A059">
-      <circle cx="18" cy="18" r="3"/>
-      <path d="M40 2c5 0 8 2 10 5-4 0-7-2-10-5zM2 40c0 5 2 8 5 10 0-4-2-7-5-10z"/>
-      <circle cx="44" cy="2.5" r="1.4"/><circle cx="2.5" cy="44" r="1.4"/>
-    </g>
-  </symbol>
-  <symbol id="ornament" viewBox="0 0 180 22">
-    <g fill="none" stroke="#C5A059" stroke-width="1.1" stroke-linecap="round">
-      <path d="M4 11h56M120 11h56"/>
-      <path d="M60 11c8-8 16-8 22 0M98 11c6-8 14-8 22 0M60 11c8 8 16 8 22 0M98 11c6 8 14 8 22 0"/>
-    </g>
-    <path d="M90 3l4 8-4 8-4-8z" fill="#C5A059"/>
-    <circle cx="4" cy="11" r="1.8" fill="#C5A059"/><circle cx="176" cy="11" r="1.8" fill="#C5A059"/>
-  </symbol>
-  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
-  <symbol id="i-share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"/></g></symbol>
-</svg>
-
-<!-- ================= INTRO: PALACE DOORS ================= -->
-<div id="intro" role="dialog" aria-label="निमंत्रण खोलें">
-  <div class="door left"></div>
-  <div class="door right"></div>
-  <div class="lanterns" data-lanterns></div>
-  <div class="seal" id="openBtn" role="button" tabindex="0" aria-label="दरवाज़ा खोलें">
-    <div class="arabic">بِسْمِ ٱللَّٰهِ</div>
-    <div class="medallion"><svg aria-hidden="true"><use href="#rose"/></svg></div>
-    <div class="tap">👆 दरवाज़ा खोलें<small>दावत-ए-वलिमा</small></div>
-  </div>
+<!-- ============ 1. ZIPPER COVER ============ -->
+<div id="cover" aria-label="निमंत्रण खोलें">
+  <canvas id="coverCanvas"></canvas>
+  <button id="seal" type="button" aria-label="ज़िप नीचे खींचकर निमंत्रण खोलें">
+    <svg viewBox="-8 -8 216 256" aria-hidden="true">
+      <defs>
+        <linearGradient id="sealIvory" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFBF3"/><stop offset=".6" stop-color="#F4EADA"/><stop offset="1" stop-color="#E8DCCB"/></linearGradient>
+        <linearGradient id="sealGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9D8B4"/><stop offset=".5" stop-color="#C9AD80"/><stop offset="1" stop-color="#9A7D4E"/></linearGradient>
+      </defs>
+      <path id="sealShape" fill="url(#sealIvory)" stroke="url(#sealGold)" stroke-width="3"/>
+      <ellipse cx="100" cy="120" rx="70" ry="92" fill="none" stroke="url(#sealGold)" stroke-width="1.4"/>
+      <ellipse cx="100" cy="120" rx="64" ry="86" fill="none" stroke="#C9AD80" stroke-width=".8" stroke-dasharray="2 3"/>
+      <g fill="none" stroke="#B0925F" stroke-width="1.3" stroke-linecap="round">
+        <path d="M100 26c-8 0-14 6-22 4c6 6 14 6 22-1c8 7 16 7 22 1c-8 2-14-4-22-4z"/>
+        <path d="M100 214c-8 0-14-6-22-4c6-6 14-6 22 1c8-7 16-7 22-1c-8-2-14 4-22 4z"/>
+        <path d="M40 98c-7 8-7 36 0 44M160 98c7 8 7 36 0 44"/>
+      </g>
+      <text x="100" y="134" text-anchor="middle" class="seal-km">K<tspan class="seal-amp" dx="4" dy="-4">&amp;</tspan><tspan dx="4" dy="4">M</tspan></text>
+      <text x="100" y="168" text-anchor="middle" class="seal-sub">WALIMA</text>
+    </svg>
+  </button>
+  <div id="zipHint"><span>नीचे खींचें</span><small>Drag down to open</small><i></i><i></i></div>
 </div>
 
-<div class="page">
+<!-- ============ 2. CURTAINS ============ -->
+<div id="curtains" aria-hidden="true">
+  <img class="curtain left" src="assets/img/curtain.svg" alt="">
+  <img class="curtain right" src="assets/img/curtain.svg" alt="">
+  <img class="valance" src="assets/img/valance.svg" alt="">
+</div>
+
+<button id="music" type="button" aria-label="संगीत रोकें / चलाएं" aria-pressed="false">
+  <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V6l10-2v11.5"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg>
+  <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+</button>
+<audio id="audio" src="assets/audio/music.mp3" loop preload="auto"></audio>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<div class="site">
 <main>
-  <!-- ================= HERO ================= -->
-  <section style="padding-top:0">
-    <div class="lanterns" data-lanterns></div>
-    <div class="paper arch reveal">
-      <svg class="finial" aria-hidden="true"><use href="#finial"/></svg>
-      <svg class="corner bl" aria-hidden="true"><use href="#corner"/></svg>
-      <svg class="corner br" aria-hidden="true"><use href="#corner"/></svg>
 
-      <div class="arabic bism-ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
-      <div class="bism-hi">• बिस्मिल्लाहिर्रहमानिर्रहीम •</div>
-      <h1 class="title">दावत - ए - वलिमा</h1>
-      <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
-
-      <div class="names">
-        <div class="name">कलिम<span class="qual">(M.Tech.)</span></div>
-        <div class="amp"><span class="heart">❤</span></div>
-        <div class="name">मुस्कान<span class="qual">(MBA)</span></div>
-      </div>
-
-      <svg class="ornament ornament-sm" aria-hidden="true"><use href="#ornament"/></svg>
-      <div class="date-chip">जुम्मा, ११ डिसेंबर २०२६<small>(१ रज्जब, हि. १४४८) · शाम ६ से ९ तक</small></div>
+  <!-- ============ 3. ROYAL STAGE (hero) ============ -->
+  <section id="stage">
+    <div class="arch-frame" aria-hidden="true"></div>
+    <img class="pillar left layer" src="assets/img/pillar.svg" alt="">
+    <img class="pillar right layer" src="assets/img/pillar.svg" alt="">
+    <div class="garland layer" aria-hidden="true">
+      <img class="g g1" src="assets/img/greenery.svg" alt="">
+      <img class="g g2" src="assets/img/greenery.svg" alt="">
+      <img class="g g3" src="assets/img/greenery.svg" alt="">
+      <img class="g g4" src="assets/img/greenery.svg" alt="">
+      <img class="r r1" src="assets/img/rose.svg" alt="">
+      <img class="r r2" src="assets/img/rose.svg" alt="">
+      <img class="r r3" src="assets/img/rose.svg" alt="">
+      <img class="r r4" src="assets/img/rose.svg" alt="">
+      <img class="r r5" src="assets/img/rose.svg" alt="">
     </div>
+    <div class="cap-flowers left layer" aria-hidden="true"><img class="g" src="assets/img/greenery.svg" alt=""><img class="r" src="assets/img/rose.svg" alt=""><img class="r s" src="assets/img/rose.svg" alt=""></div>
+    <div class="cap-flowers right layer" aria-hidden="true"><img class="g" src="assets/img/greenery.svg" alt=""><img class="r" src="assets/img/rose.svg" alt=""><img class="r s" src="assets/img/rose.svg" alt=""></div>
+
+    <div class="stage-text">
+      <div class="bism-ar st">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+      <div class="bism-hi st">बिस्मिल्लाहिर्रहमानिर्रहीम</div>
+      <h1 class="walima-title st">दावत - ए - वलिमा</h1>
+      <div class="script-names st">Kalim <span>&amp;</span> Muskan</div>
+      <div class="hi-names st">
+        <span>कलिम <small>(M.Tech.)</small></span>
+        <em>&amp;</em>
+        <span>मुस्कान <small>(MBA)</small></span>
+      </div>
+    </div>
+
+    <img class="fountain layer" src="assets/img/fountain.svg" alt="">
+    <a class="scroll-cue" href="#invite" aria-label="नीचे देखें"><span></span></a>
   </section>
 
-  <!-- ================= INVITATION TEXT ================= -->
-  <section>
-    <div class="paper reveal">
-      <svg class="corner tl" aria-hidden="true"><use href="#corner"/></svg>
-      <svg class="corner tr" aria-hidden="true"><use href="#corner"/></svg>
-      <svg class="corner bl" aria-hidden="true"><use href="#corner"/></svg>
-      <svg class="corner br" aria-hidden="true"><use href="#corner"/></svg>
-
-      <svg class="crescent" aria-hidden="true"><use href="#crescent"/></svg>
+  <!-- ============ INVITATION MESSAGE ============ -->
+  <section id="invite" class="framed">
+    <div class="flora tl" aria-hidden="true"><img class="g" src="assets/img/greenery.svg" alt=""><img class="r" src="assets/img/rose.svg" alt=""></div>
+    <div class="flora br" aria-hidden="true"><img class="g" src="assets/img/greenery.svg" alt=""><img class="r" src="assets/img/rose.svg" alt=""></div>
+    <div class="frame-in rv">
       <p class="body">
         मोहतरम ज. अस्सलामु अलैकुम, अल्लाह के फजलो करमसे हमारे घर
         मरहूम ज. कासम आबुमिया पठाण इनके पोते और ज. ॲड. हाजी शौकत कासम पठाण,
         सा. खंडाळा (पारगांव), ता. खंडाळा, जि. सातारा इनके फर्जंद
       </p>
-
-      <div class="names" style="margin:22px 0">
-        <div class="name">कलिम<span class="qual">(M.Tech.)</span></div>
+      <div class="pair">
+        <div class="hname">कलिम <small>(M.Tech.)</small></div>
         <div class="join">की अक्दख्वॉनी</div>
-        <div class="name">मुस्कान<span class="qual">(MBA)</span></div>
+        <div class="hname">मुस्कान <small>(MBA)</small></div>
       </div>
-
       <p class="body">
         ज. महेबुब अमीर चौधरी सा. कोंढवा-खुर्द, पुणे इनकी दुख्तर नेक अख्तर
         के साथ होना करार पाया है । इंशाअल्लाह वलिमा ११ डिसेंबर २०२६ (१ रज्जब, हि. १४४८)
@@ -429,41 +116,33 @@ footer b{display:block;font-family:var(--f-title);font-weight:400;font-size:22px
     </div>
   </section>
 
-  <!-- ================= EVENT + VENUE ================= -->
-  <section>
-    <div class="events">
-      <div class="paper arch event reveal">
-        <svg class="finial" aria-hidden="true"><use href="#finial"/></svg>
-        <svg class="icon" aria-hidden="true"><use href="#crescent"/></svg>
-        <div class="label">दावत ए वलिमा</div>
-        <div class="when">जुम्मा, ११ डिसेंबर २०२६</div>
-        <div class="sub">(१ रज्जब, हि. १४४८)</div>
-        <div class="time">शाम ६ से ९ तक</div>
-        <div>
-          <button class="btn" id="calBtn" type="button"><svg aria-hidden="true"><use href="#i-cal"/></svg>कैलेंडर में जोड़ें</button>
-        </div>
-      </div>
+  <div class="divider" aria-hidden="true"><img class="g l" src="assets/img/greenery.svg" alt=""><img class="r" src="assets/img/rose.svg" alt=""><img class="g rr" src="assets/img/greenery.svg" alt=""></div>
 
-      <div class="paper arch event reveal">
-        <svg class="finial" aria-hidden="true"><use href="#finial"/></svg>
-        <svg class="icon" aria-hidden="true"><use href="#dome"/></svg>
-        <div class="label">मकाम</div>
-        <div class="place">साई सागर मंगल कार्यालय</div>
-        <div class="sub">रेस्ट हाऊस के पास,<br>खंडाळा</div>
-        <div class="map">
-          <iframe title="साई सागर मंगल कार्यालय, खंडाळा - नक्शा" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-            src="https://maps.google.com/maps?q=Sai%20Sagar%20Mangal%20Karyalay%2C%20322C%2BCJ7%2C%20Khandala%2C%20Maharashtra%20412802&z=16&output=embed"></iframe>
-        </div>
-        <a class="btn" target="_blank" rel="noopener"
-           href="https://www.google.com/maps/search/?api=1&query=Sai+Sagar+Mangal+Karyalay%2C+322C%2BCJ7%2C+Khandala%2C+Maharashtra+412802"><svg aria-hidden="true"><use href="#i-pin"/></svg>लोकेशन देखें</a>
+  <!-- ============ 4. SCRATCH TO REVEAL ============ -->
+  <section id="reveal" class="rv">
+    <p class="eyebrow">Save the Date</p>
+    <h2 class="sec-title">Scratch to Reveal</h2>
+    <p class="sec-sub">दिल को उंगली से खुरचें और तारीख़ देखें</p>
+    <div class="heart-wrap" id="heartWrap">
+      <div class="heart-under">
+        <span class="hu-day">जुम्मा</span>
+        <span class="hu-date">११ डिसेंबर २०२६</span>
+        <span class="hu-hijri">(१ रज्जब, हि. १४४८)</span>
+        <span class="hu-time">शाम ६ से ९ तक</span>
       </div>
+      <canvas id="heart" role="button" tabindex="0" aria-label="तारीख़ देखने के लिए दिल को खुरचें, या Enter दबाएं"></canvas>
     </div>
+    <p class="after-reveal">इन शा अल्लाह, इसी दिन मिलते हैं</p>
+    <button class="btn" id="calBtn" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+      Save the Date
+    </button>
   </section>
 
-  <!-- ================= COUNTDOWN ================= -->
-  <section class="countdown reveal">
-    <div class="label on-dark">वलिमा में बाकी</div>
-    <div class="count" id="count">
+  <!-- ============ COUNTDOWN ============ -->
+  <section id="countdown" class="rv">
+    <h2 class="sec-title hi">वलिमा में बाकी</h2>
+    <div class="count">
       <div><b id="cd-d">०</b><span>दिन</span></div>
       <div><b id="cd-h">०</b><span>घंटे</span></div>
       <div><b id="cd-m">०</b><span>मिनट</span></div>
@@ -471,15 +150,44 @@ footer b{display:block;font-family:var(--f-title);font-weight:400;font-size:22px
     </div>
   </section>
 
-  <!-- ================= HOSTS ================= -->
-  <section>
-    <div class="paper reveal">
-      <svg class="corner tl" aria-hidden="true"><use href="#corner"/></svg>
-      <svg class="corner tr" aria-hidden="true"><use href="#corner"/></svg>
-      <svg class="corner bl" aria-hidden="true"><use href="#corner"/></svg>
-      <svg class="corner br" aria-hidden="true"><use href="#corner"/></svg>
+  <div class="divider" aria-hidden="true"><img class="g l" src="assets/img/greenery.svg" alt=""><img class="r" src="assets/img/rose.svg" alt=""><img class="g rr" src="assets/img/greenery.svg" alt=""></div>
 
-      <div class="label">आपके अद्वाई</div>
+  <!-- ============ PROGRAMME ============ -->
+  <section id="programme">
+    <p class="eyebrow rv">Programme</p>
+    <h2 class="sec-title hi rv">दावत ए वलिमा</h2>
+    <ol class="timeline">
+      <li class="rv"><i></i><span class="t-k">तारीख़</span><span class="t-v">जुम्मा, ११ डिसेंबर २०२६</span><span class="t-s">(१ रज्जब, हि. १४४८)</span></li>
+      <li class="rv"><i></i><span class="t-k">वक़्त</span><span class="t-v">शाम ६ से ९ तक</span></li>
+      <li class="rv"><i></i><span class="t-k">मकाम</span><span class="t-v">साई सागर मंगल कार्यालय</span><span class="t-s">रेस्ट हाऊस के पास, खंडाळा</span></li>
+    </ol>
+  </section>
+
+  <!-- ============ VENUE ============ -->
+  <section id="venue" class="rv">
+    <p class="eyebrow">Venue</p>
+    <h2 class="sec-title hi">मकाम</h2>
+    <div class="place">साई सागर मंगल कार्यालय</div>
+    <div class="place-sub">रेस्ट हाऊस के पास, खंडाळा</div>
+    <div class="map">
+      <iframe title="साई सागर मंगल कार्यालय, खंडाळा - नक्शा" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Sai%20Sagar%20Mangal%20Karyalay%2C%20322C%2BCJ7%2C%20Khandala%2C%20Maharashtra%20412802&amp;z=16&amp;output=embed"></iframe>
+    </div>
+    <a class="btn" target="_blank" rel="noopener"
+       href="https://www.google.com/maps/search/?api=1&amp;query=Sai+Sagar+Mangal+Karyalay%2C+322C%2BCJ7%2C+Khandala%2C+Maharashtra+412802">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      लोकेशन देखें
+    </a>
+  </section>
+
+  <div class="divider" aria-hidden="true"><img class="g l" src="assets/img/greenery.svg" alt=""><img class="r" src="assets/img/rose.svg" alt=""><img class="g rr" src="assets/img/greenery.svg" alt=""></div>
+
+  <!-- ============ FAMILY ============ -->
+  <section id="family" class="framed">
+    <div class="flora tr" aria-hidden="true"><img class="g" src="assets/img/greenery.svg" alt=""><img class="r" src="assets/img/rose.svg" alt=""></div>
+    <div class="flora bl" aria-hidden="true"><img class="g" src="assets/img/greenery.svg" alt=""><img class="r" src="assets/img/rose.svg" alt=""></div>
+    <div class="frame-in rv">
+      <h2 class="sec-title hi">आपके अद्वाई</h2>
       <ul class="hosts">
         <li class="lead">ज. ॲड. हाजी शौकत कासम पठाण <small>(नोटरी भारत सरकार)</small></li>
         <li>ज. हाजी शहाबुद्दीन कासम पठाण</li>
@@ -493,231 +201,33 @@ footer b{display:block;font-family:var(--f-title);font-weight:400;font-size:22px
         <li>ज. जुनेद दाऊदखान पठाण</li>
         <li>हाजी असिफ, जमीर, समीर, साहिल, अजिम, अनस, इरफान ।</li>
       </ul>
-      <svg class="ornament ornament-sm" aria-hidden="true"><use href="#ornament"/></svg>
       <div class="family">तमाम पठाण परिवार<br>रिश्तेदार और दोस्त अहबाब ।</div>
       <div class="masjid">जामा मस्जिद खंडाळा</div>
     </div>
   </section>
 
-  <!-- ================= CLOSING ================= -->
-  <section class="closing reveal">
-    <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
-    <div class="arabic">بَارَكَ ٱللَّٰهُ لَكُمَا</div>
+  <!-- ============ CLOSING ============ -->
+  <section id="closing" class="rv">
+    <div class="closing-ar">بَارَكَ ٱللَّٰهُ لَكُمَا</div>
     <p>बारकल्लाहु लकुमा — अल्लाह आप दोनों को बरकत दे</p>
     <div class="btn-row">
-      <button class="btn gold" id="petalBtn" type="button">🌹 दुआओं के फूल बरसाएं</button>
-      <button class="btn" id="shareBtn" type="button"><svg aria-hidden="true"><use href="#i-share"/></svg>निमंत्रण शेयर करें</button>
+      <button class="btn wa" id="shareBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.5 23.5l5.9-1.5A11.8 11.8 0 0 0 20.5 3.5zM12 21.4a9.7 9.7 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21.4zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4z"/></svg>
+        WhatsApp पर शेयर करें
+      </button>
+      <button class="btn ghost" id="petalBtn" type="button">दुआओं के फूल बरसाएं</button>
     </div>
   </section>
 </main>
 
 <footer>
-  <svg aria-hidden="true"><use href="#rose"/></svg>
+  <img src="assets/img/rose.svg" alt="" width="54" height="54">
   आपकी तशरीफ आवरी के मुंतज़िर
   <b>तमाम पठाण परिवार</b>
 </footer>
 </div>
 
-<button id="music" type="button" aria-label="संगीत चालू/बंद">♫</button>
-<!-- Optional background music: put a file named music.mp3 next to this page -->
-<audio id="audio" src="music.mp3" loop preload="none"></audio>
-
-<script>
-(function(){
-  'use strict';
-
-  // ---- Lanterns ----
-  var set=[{x:'5%',w:24,top:-8,delay:0},{x:'19%',w:32,top:8,delay:.8},{x:'72%',w:32,top:8,delay:1.4},{x:'87%',w:24,top:-8,delay:.4}];
-  document.querySelectorAll('[data-lanterns]').forEach(function(el){
-    set.forEach(function(l){
-      var d=document.createElement('div'); d.className='lantern';
-      d.style.left=l.x; d.style.animationDelay=l.delay+'s';
-      d.innerHTML='<svg width="'+l.w+'" height="'+Math.round(l.w*2.4)+'" style="margin-top:'+l.top+'px" aria-hidden="true"><use href="#lantern"/></svg>';
-      el.appendChild(d);
-    });
-  });
-
-  // ---- Doors ----
-  var intro=document.getElementById('intro'), audio=document.getElementById('audio'), music=document.getElementById('music');
-  function openDoors(){
-    if(intro.classList.contains('open')) return;
-    intro.classList.add('open');
-    document.body.classList.remove('locked');
-    petals(36);
-    startMusic();
-    setTimeout(function(){ intro.classList.add('gone'); }, 1800);
-  }
-  var openBtn=document.getElementById('openBtn');
-  openBtn.addEventListener('click', openDoors);
-  openBtn.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openDoors(); } });
-  // ---- Music: your own music.mp3 if present, otherwise a built-in melody ----
-  // The built-in melody is an original composition in the Arabic Hijaz scale,
-  // played live by the browser (oud-like pluck, soft drone and daf drum). No file needed.
-  var mode=null, playing=false;
-  function startMusic(){
-    music.style.display='flex';
-    var tried=audio.play();
-    if(tried && tried.then){
-      tried.then(function(){ mode='file'; playing=true; setIcon(); })
-           .catch(function(){ startSynth(); });
-    } else { startSynth(); }
-  }
-  function setIcon(){ music.textContent = playing ? '♫' : '🔇'; music.setAttribute('aria-pressed', playing); }
-  music.addEventListener('click', function(){
-    if(mode==='file'){ if(audio.paused){ audio.play(); playing=true; } else { audio.pause(); playing=false; } }
-    else if(mode==='synth'){ playing ? Synth.pause() : Synth.resume(); playing=!playing; }
-    else { startMusic(); return; }
-    setIcon();
-  });
-  function startSynth(){ if(Synth.start()){ mode='synth'; playing=true; } setIcon(); }
-
-  var Synth=(function(){
-    var AC=window.AudioContext||window.webkitAudioContext, ctx, master, wet, timer, next=0, step=0;
-    var BPM=66, beat=60/BPM;
-    var N={C4:261.63,D4:293.66,Eb4:311.13,Fs4:369.99,G4:392.00,A4:440.00,Bb4:466.16,C5:523.25,D5:587.33};
-    // Melody (note, beats): four phrases in D Hijaz
-    var tune=[
-      ['A4',1],['Bb4',.5],['A4',.5],['G4',1],['Fs4',1],['G4',.5],['Fs4',.5],['Eb4',1],['D4',2],
-      ['D4',.5],['Eb4',.5],['Fs4',1],['G4',1],['A4',1],['Bb4',.5],['C5',.5],['Bb4',1],['A4',2],
-      ['D5',1],['C5',.5],['Bb4',.5],['A4',1],['G4',1],['Fs4',.5],['G4',.5],['A4',1],['G4',.5],['Fs4',1.5],
-      ['Eb4',1],['Fs4',.5],['Eb4',.5],['D4',1],['C4',1],['Eb4',1],['D4',3]
-    ];
-    var events=[], t=0;
-    tune.forEach(function(n){ events.push({t:t,f:N[n[0]],d:n[1]}); t+=n[1]; });
-    var LOOP=t; // beats per loop
-
-    function impulse(sec){
-      var len=ctx.sampleRate*sec, buf=ctx.createBuffer(2,len,ctx.sampleRate);
-      for(var c=0;c<2;c++){ var d=buf.getChannelData(c); for(var i=0;i<len;i++){ d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3); } }
-      return buf;
-    }
-    function pluck(f,at,dur){
-      var g=ctx.createGain(), lp=ctx.createBiquadFilter();
-      lp.type='lowpass'; lp.frequency.setValueAtTime(2400,at); lp.frequency.exponentialRampToValueAtTime(700,at+dur);
-      [['triangle',0],['sawtooth',4]].forEach(function(o){
-        var osc=ctx.createOscillator(); osc.type=o[0]; osc.frequency.value=f; osc.detune.value=o[1];
-        osc.connect(lp); osc.start(at); osc.stop(at+dur+.1);
-      });
-      g.gain.setValueAtTime(0.0001,at); g.gain.exponentialRampToValueAtTime(.22,at+.012);
-      g.gain.exponentialRampToValueAtTime(.0001,at+dur);
-      lp.connect(g); g.connect(master); g.connect(wet);
-    }
-    function dum(at){
-      var o=ctx.createOscillator(), g=ctx.createGain();
-      o.type='sine'; o.frequency.setValueAtTime(95,at); o.frequency.exponentialRampToValueAtTime(48,at+.3);
-      g.gain.setValueAtTime(.32,at); g.gain.exponentialRampToValueAtTime(.0001,at+.4);
-      o.connect(g); g.connect(master); o.start(at); o.stop(at+.45);
-    }
-    function tek(at,v){
-      var len=ctx.sampleRate*.09, b=ctx.createBuffer(1,len,ctx.sampleRate), d=b.getChannelData(0);
-      for(var i=0;i<len;i++) d[i]=Math.random()*2-1;
-      var s=ctx.createBufferSource(), bp=ctx.createBiquadFilter(), g=ctx.createGain();
-      s.buffer=b; bp.type='bandpass'; bp.frequency.value=2200; bp.Q.value=1.2;
-      g.gain.setValueAtTime(v,at); g.gain.exponentialRampToValueAtTime(.0001,at+.08);
-      s.connect(bp); bp.connect(g); g.connect(master); g.connect(wet); s.start(at);
-    }
-    function drone(){
-      [146.83,220].forEach(function(f,i){
-        var o=ctx.createOscillator(), g=ctx.createGain(), lfo=ctx.createOscillator(), lg=ctx.createGain();
-        o.type='sine'; o.frequency.value=f; g.gain.value=i?.018:.03;
-        lfo.frequency.value=.15+i*.07; lg.gain.value=.012; lfo.connect(lg); lg.connect(g.gain);
-        o.connect(g); g.connect(master); g.connect(wet); o.start(); lfo.start();
-      });
-    }
-    function schedule(){
-      var ahead=ctx.currentTime+.4;
-      while(next<ahead){
-        var pos=step%(LOOP*2); // half-beat grid
-        var b=pos/2;
-        events.forEach(function(e){ if(e.t===b) pluck(e.f,next,Math.max(.5,e.d*beat*1.4)); });
-        // daf: dum on 1 and 3, tek on the off-beats
-        var inBar=b%4;
-        if(inBar===0||inBar===2) dum(next);
-        else if(inBar===1.5||inBar===3.5) tek(next,.06);
-        else if(inBar===3) tek(next,.04);
-        next+=beat/2; step++;
-      }
-    }
-    return {
-      start:function(){
-        if(!AC) return false;
-        try{
-          ctx=new AC();
-          master=ctx.createGain(); master.gain.setValueAtTime(0.0001,ctx.currentTime);
-          master.gain.exponentialRampToValueAtTime(.55,ctx.currentTime+2.5);
-          var rev=ctx.createConvolver(); rev.buffer=impulse(2.6);
-          wet=ctx.createGain(); wet.gain.value=.35; wet.connect(rev); rev.connect(master);
-          master.connect(ctx.destination);
-          drone(); next=ctx.currentTime+.15; step=0;
-          timer=setInterval(schedule,100); schedule();
-          return true;
-        }catch(e){ return false; }
-      },
-      pause:function(){ if(ctx) ctx.suspend(); },
-      resume:function(){ if(ctx) ctx.resume(); }
-    };
-  })();
-
-  // ---- Rose petals (maroon + blush) ----
-  function petals(n){
-    for(var i=0;i<n;i++){
-      var p=document.createElement('span');
-      p.className='petal '+(Math.random()<.5?'m':'b');
-      p.style.left=(Math.random()*100)+'vw';
-      p.style.setProperty('--dx',(Math.random()*120-60)+'px');
-      p.style.setProperty('--rot',(Math.random()*640-320)+'deg');
-      p.style.animationDuration=(4+Math.random()*3)+'s';
-      p.style.animationDelay=(Math.random()*1.4)+'s';
-      p.style.transform='scale('+(0.6+Math.random()*0.6)+')';
-      document.body.appendChild(p);
-      p.addEventListener('animationend', function(){ this.remove(); });
-    }
-  }
-  document.getElementById('petalBtn').addEventListener('click', function(){ petals(44); });
-
-  // ---- Reveal on scroll ----
-  var els=document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    },{threshold:.12});
-    els.forEach(function(el){ io.observe(el); });
-  } else { els.forEach(function(el){ el.classList.add('in'); }); }
-
-  // ---- Countdown (Devanagari digits) ----
-  var target=new Date('2026-12-11T18:00:00+05:30').getTime(), dev='०१२३४५६७८९';
-  function hi(n){ return String(n).replace(/\d/g,function(d){ return dev[d]; }); }
-  var cd={d:document.getElementById('cd-d'),h:document.getElementById('cd-h'),m:document.getElementById('cd-m'),s:document.getElementById('cd-s')};
-  function tick(){
-    var t=Math.max(0,target-Date.now());
-    cd.d.textContent=hi(Math.floor(t/864e5));
-    cd.h.textContent=hi(Math.floor(t/36e5)%24);
-    cd.m.textContent=hi(Math.floor(t/6e4)%60);
-    cd.s.textContent=hi(Math.floor(t/1e3)%60);
-  }
-  tick(); setInterval(tick,1000);
-
-  // ---- Add to calendar (.ics) ----
-  document.getElementById('calBtn').addEventListener('click', function(){
-    var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Walima Invite//HI','BEGIN:VEVENT',
-      'UID:walima-kalim-muskan-20261211','DTSTAMP:20261204T000000Z',
-      'DTSTART:20261211T123000Z','DTEND:20261211T153000Z',
-      'SUMMARY:दावत-ए-वलिमा · कलिम ❤ मुस्कान',
-      'LOCATION:साई सागर मंगल कार्यालय\\, रेस्ट हाऊस के पास\\, खंडाळा',
-      'DESCRIPTION:तमाम पठाण परिवार की तरफ से दावत-ए-वलिमा',
-      'END:VEVENT','END:VCALENDAR'].join('\r\n');
-    var a=document.createElement('a');
-    a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar;charset=utf-8'}));
-    a.download='walima-kalim-muskan.ics'; document.body.appendChild(a); a.click(); a.remove();
-  });
-
-  // ---- Share ----
-  document.getElementById('shareBtn').addEventListener('click', function(){
-    var text='दावत-ए-वलिमा · कलिम ❤ मुस्कान · जुम्मा, ११ डिसेंबर २०२६, शाम ६ से ९ तक · साई सागर मंगल कार्यालय, खंडाळा';
-    if(navigator.share){ navigator.share({title:document.title,text:text,url:location.href}).catch(function(){}); }
-    else { window.open('https://wa.me/?text='+encodeURIComponent(text+'\n'+location.href),'_blank'); }
-  });
-})();
-</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
