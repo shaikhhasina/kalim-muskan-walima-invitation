@@ -264,6 +264,9 @@
     }
   }
 
+  /* ---------------- Scroll hint ---------------- */
+  addEventListener('scroll', function () { if (scrollY > 60) body.classList.add('scrolled'); }, { passive: true });
+
   /* ---------------- Scroll reveal ---------------- */
   var rvs = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window) {
@@ -355,8 +358,8 @@
     if (reduce) return;
     var d = Math.min(window.devicePixelRatio || 1, 2);
     cf.width = innerWidth * d; cf.height = innerHeight * d; cfx.setTransform(d, 0, 0, d, 0, 0);
-    var petals = kind === 'petals', n = petals ? 70 : 130;
-    var cols = petals ? ['#FFFFFF', '#FBF6EC', '#F1EBDD', '#E8DCCB'] : ['#89947B', '#C9AD80', '#E8DCCB', '#FFF8ED', '#424D38', '#E9D8B4'];
+    var petals = kind === 'petals', n = petals ? 90 : 130;
+    var cols = petals ? ['#C8102E', '#A50D26', '#E0314B', '#8E0B20', '#D42240'] : ['#89947B', '#C9AD80', '#E8DCCB', '#FFF8ED', '#424D38', '#E9D8B4'];
     for (var i = 0; i < n; i++) {
       parts.push({
         x: petals ? Math.random() * innerWidth : innerWidth / 2 + (Math.random() - .5) * 80,
@@ -381,7 +384,8 @@
       cfx.save(); cfx.translate(p.x, p.y); cfx.rotate(p.r); cfx.fillStyle = p.c;
       if (p.petal) {
         cfx.shadowColor = 'rgba(90,80,60,.25)'; cfx.shadowBlur = 3;
-        cfx.beginPath(); cfx.ellipse(0, 0, p.w / 2, p.h / 2, 0, 0, Math.PI * 2); cfx.fill();
+        cfx.beginPath(); cfx.moveTo(0, -p.h / 2); cfx.bezierCurveTo(p.w * .7, -p.h / 2, p.w * .6, p.h * .35, 0, p.h / 2); cfx.bezierCurveTo(-p.w * .6, p.h * .35, -p.w * .7, -p.h / 2, 0, -p.h / 2); cfx.fill();
+        cfx.shadowBlur = 0; cfx.fillStyle = 'rgba(255,255,255,.16)'; cfx.beginPath(); cfx.ellipse(-p.w * .12, -p.h * .12, p.w * .18, p.h * .22, 0, 0, Math.PI * 2); cfx.fill();
       } else cfx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * Math.abs(Math.cos(p.life / 8)));
       cfx.restore();
     });
