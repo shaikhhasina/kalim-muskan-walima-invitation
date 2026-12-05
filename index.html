@@ -217,6 +217,40 @@
     </div>
   </section>
 
+  <div class="divider" aria-hidden="true"><img class="g l" src="assets/img/greenery.svg" alt=""><img class="r" src="assets/img/rose.svg" alt=""><img class="g rr" src="assets/img/greenery.svg" alt=""></div>
+
+  <!-- ============ RSVP ============ -->
+  <section id="rsvp" class="rv">
+    <p class="eyebrow">RSVP</p>
+    <h2 class="sec-title hi">अपनी आमद की इत्तिला दें</h2>
+    <p class="rsvp-note">मेहरबानी करके बताएं कि आप तशरीफ़ ला रहे हैं या नहीं</p>
+    <form id="rsvpForm" class="rsvp-card" novalidate onsubmit="return false">
+      <div class="rsvp-choice" role="radiogroup" aria-label="आमद">
+        <button type="button" role="radio" aria-checked="true" class="on" data-v="इंशाअल्लाह, ज़रूर आएंगे">ज़रूर आएंगे</button>
+        <button type="button" role="radio" aria-checked="false" data-v="कोशिश करेंगे">कोशिश करेंगे</button>
+        <button type="button" role="radio" aria-checked="false" data-v="माज़रत, नहीं आ पाएंगे">नहीं आ पाएंगे</button>
+      </div>
+      <label class="rsvp-field">आपका नाम
+        <input id="rsvpName" type="text" placeholder="जैसे: ज. सलीम शेख" autocomplete="name" required>
+      </label>
+      <div class="rsvp-field" id="rsvpCountWrap">कितने मेहमान?
+        <div class="rsvp-stepper">
+          <button type="button" id="rsvpMinus" aria-label="कम करें">−</button>
+          <output id="rsvpCount" aria-live="polite">२</output>
+          <button type="button" id="rsvpPlus" aria-label="ज़्यादा करें">+</button>
+        </div>
+      </div>
+      <label class="rsvp-field">दुआ / पैग़ाम <small>(अगर चाहें)</small>
+        <textarea id="rsvpMsg" rows="2" placeholder="दूल्हा-दुल्हन के लिए दुआ लिखें"></textarea>
+      </label>
+      <p class="rsvp-err" id="rsvpErr" role="alert"></p>
+      <button class="btn wa" id="rsvpSend" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.5 23.5l5.9-1.5A11.8 11.8 0 0 0 20.5 3.5zM12 21.4a9.7 9.7 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21.4z"/></svg>
+        WhatsApp पर जवाब भेजें
+      </button>
+    </form>
+  </section>
+
   <!-- ============ CLOSING ============ -->
   <section id="closing" class="rv">
     <div class="closing-ar">بَارَكَ ٱللَّٰهُ لَكُمَا</div>

@@ -428,6 +428,40 @@
     a.download = 'walima-kalim-muskan.ics'; document.body.appendChild(a); a.click(); a.remove();
   });
 
+  /* ---------------- RSVP (sent on WhatsApp) ----------------
+     Put the host's WhatsApp number here (country code, digits only, e.g. '919876543210')
+     so replies go straight to them. Left empty, the guest picks who to send it to. */
+  var RSVP_WA = '919158160786';
+  var hiNum = function (n) { return String(n).replace(/\d/g, function (d) { return '०१२३४५६७८९'[d]; }); };
+  var rsvpChoice = 'इंशाअल्लाह, ज़रूर आएंगे', rsvpPeople = 2;
+  var rsvpBtns = document.querySelectorAll('.rsvp-choice button');
+  [].forEach.call(rsvpBtns, function (b) {
+    b.addEventListener('click', function () {
+      [].forEach.call(rsvpBtns, function (x) { x.classList.remove('on'); x.setAttribute('aria-checked', 'false'); });
+      b.classList.add('on'); b.setAttribute('aria-checked', 'true'); rsvpChoice = b.dataset.v;
+      $('rsvpCountWrap').classList.toggle('hide', rsvpChoice.indexOf('नहीं') > -1);
+    });
+  });
+  function setPeople(n) { rsvpPeople = clamp(n, 1, 20); $('rsvpCount').textContent = hiNum(rsvpPeople); }
+  $('rsvpMinus').addEventListener('click', function () { setPeople(rsvpPeople - 1); });
+  $('rsvpPlus').addEventListener('click', function () { setPeople(rsvpPeople + 1); });
+  $('rsvpName').addEventListener('input', function () { this.classList.remove('bad'); $('rsvpErr').textContent = ''; });
+  $('rsvpSend').addEventListener('click', function () {
+    var name = $('rsvpName').value.trim();
+    if (!name) {
+      $('rsvpName').classList.add('bad'); $('rsvpErr').textContent = 'मेहरबानी करके अपना नाम लिखें';
+      $('rsvpName').focus(); return;
+    }
+    var coming = rsvpChoice.indexOf('नहीं') === -1;
+    var msg = $('rsvpMsg').value.trim();
+    var text = 'अस्सलामु अलैकुम 🌹\nदावत-ए-वलिमा · कलिम & मुस्कान (११ डिसेंबर २०२६)\n\n' +
+      'नाम: ' + name + '\nआमद: ' + rsvpChoice +
+      (coming ? '\nमेहमान: ' + hiNum(rsvpPeople) : '') +
+      (msg ? '\nदुआ: ' + msg : '');
+    window.open('https://wa.me/' + RSVP_WA + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    if (coming) confetti('petals');
+  });
+
   /* ---------------- WhatsApp share ---------------- */
   $('shareBtn').addEventListener('click', function () {
     var text = 'दावत-ए-वलिमा · कलिम & मुस्कान\nजुम्मा, ११ डिसेंबर २०२६ · शाम ६ से ९ तक\nसाई सागर मंगल कार्यालय, खंडाळा\n' + location.href;
