@@ -19,10 +19,10 @@
 <!-- ============ 1. ZIPPER COVER ============ -->
 <div id="cover" aria-label="निमंत्रण खोलें">
   <canvas id="coverCanvas"></canvas>
-  <button id="seal" type="button" aria-label="ज़िप नीचे खींचकर निमंत्रण खोलें">
+  <button id="seal" type="button" aria-label="टैप करके निमंत्रण खोलें">
     <svg viewBox="-8 -8 216 256" aria-hidden="true">
       <defs>
-        <linearGradient id="sealIvory" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFBF3"/><stop offset=".6" stop-color="#F4EADA"/><stop offset="1" stop-color="#E8DCCB"/></linearGradient>
+        <linearGradient id="sealIvory" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1E2"/><stop offset=".55" stop-color="#F8DFC6"/><stop offset="1" stop-color="#EECBA8"/></linearGradient>
         <linearGradient id="sealGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9D8B4"/><stop offset=".5" stop-color="#C9AD80"/><stop offset="1" stop-color="#9A7D4E"/></linearGradient>
       </defs>
       <path id="sealShape" fill="url(#sealIvory)" stroke="url(#sealGold)" stroke-width="3"/>
@@ -33,15 +33,17 @@
         <path d="M100 214c-8 0-14-6-22-4c6-6 14-6 22 1c8-7 16-7 22-1c-8-2-14 4-22 4z"/>
         <path d="M40 98c-7 8-7 36 0 44M160 98c7 8 7 36 0 44"/>
       </g>
-      <text x="100" y="134" text-anchor="middle" class="seal-km">K<tspan class="seal-amp" dx="4" dy="-4">&amp;</tspan><tspan dx="4" dy="4">M</tspan></text>
-      <text x="100" y="168" text-anchor="middle" class="seal-sub">WALIMA</text>
+      <g class="seal-sprig" transform="translate(100 78)"><path d="M0 14V-14" stroke="#7C7A4E" stroke-width="1.4" fill="none" stroke-linecap="round"/><g fill="#7C7A4E"><ellipse cx="0" cy="-17" rx="2.6" ry="6"/><ellipse cx="-6" cy="-6" rx="2.4" ry="6.2" transform="rotate(-42 -6 -6)"/><ellipse cx="6" cy="-6" rx="2.4" ry="6.2" transform="rotate(42 6 -6)"/><ellipse cx="-6" cy="5" rx="2.3" ry="5.8" transform="rotate(-48 -6 5)"/><ellipse cx="6" cy="5" rx="2.3" ry="5.8" transform="rotate(48 6 5)"/></g></g>
+      <text x="100" y="127" text-anchor="middle" class="seal-tap">TAP TO OPEN</text>
+      <g class="seal-sprig" transform="translate(100 162) scale(1 -1)"><path d="M0 14V-14" stroke="#7C7A4E" stroke-width="1.4" fill="none" stroke-linecap="round"/><g fill="#7C7A4E"><ellipse cx="0" cy="-17" rx="2.6" ry="6"/><ellipse cx="-6" cy="-6" rx="2.4" ry="6.2" transform="rotate(-42 -6 -6)"/><ellipse cx="6" cy="-6" rx="2.4" ry="6.2" transform="rotate(42 6 -6)"/><ellipse cx="-6" cy="5" rx="2.3" ry="5.8" transform="rotate(-48 -6 5)"/><ellipse cx="6" cy="5" rx="2.3" ry="5.8" transform="rotate(48 6 5)"/></g></g>
     </svg>
   </button>
-  <div id="zipHint"><span>नीचे खींचें</span><small>Drag down to open</small><i></i><i></i></div>
+  <div id="zipHint"><span>खोलने के लिए टैप करें</span><small>Tap or drag down</small><i></i><i></i></div>
 </div>
 
 <!-- ============ 2. CURTAINS ============ -->
 <div id="curtains" aria-hidden="true">
+  <div class="curtain-glow"></div>
   <img class="curtain left" src="assets/img/curtain.svg" alt="">
   <img class="curtain right" src="assets/img/curtain.svg" alt="">
   <img class="valance" src="assets/img/valance.svg" alt="">
@@ -85,11 +87,15 @@
       <div class="bism-ar st">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
       <div class="bism-hi st">बिस्मिल्लाहिर्रहमानिर्रहीम</div>
       <h1 class="walima-title st">दावत - ए - वलिमा</h1>
-      <div class="script-names st">Kalim <span>&amp;</span> Muskan</div>
-      <div class="hi-names st">
-        <span>कलिम <small>(M.Tech.)</small></span>
+      <div class="script-names" aria-label="Kalim &amp; Muskan">
+        <span class="nm nm1" aria-hidden="true">Kalim</span>
+        <span class="amp" aria-hidden="true">&amp;</span>
+        <span class="nm nm2" aria-hidden="true">Muskan</span>
+      </div>
+      <div class="hi-names">
+        <span class="plq plq1">कलिम <small>(M.Tech.)</small></span>
         <em>&amp;</em>
-        <span>मुस्कान <small>(MBA)</small></span>
+        <span class="plq plq2">मुस्कान <small>(MBA)</small></span>
       </div>
     </div>
 

@@ -247,20 +247,28 @@
     body.classList.remove('locked'); body.classList.add('opened');
     if (hasGsap && !reduce) {
       var tl = gsap.timeline();
-      tl.to(curL, { scaleX: .16, skewY: -1, duration: 2.8, ease: 'power2.inOut' }, .2)
-        .to(curR, { scaleX: -.16, skewY: 1, duration: 2.8, ease: 'power2.inOut' }, .2)
-        .to('.valance', { yPercent: -8, duration: 2.8, ease: 'power2.inOut' }, .2)
-        .from('.arch-frame', { opacity: 0, scale: .96, duration: 1.6, ease: 'power2.out' }, .6)
-        .from('.pillar', { opacity: 0, y: 40, duration: 1.6, ease: 'power3.out', stagger: .1 }, .7)
-        .from('.fountain', { opacity: 0, y: 30, duration: 1.6, ease: 'power3.out' }, .9)
-        .from('.garland .g, .cap-flowers', { opacity: 0, y: -16, duration: 1.4, ease: 'power2.out', stagger: .06 }, 1.0)
-        .from('.garland .r', { opacity: 0, scale: .5, duration: 1.1, ease: 'back.out(1.8)', stagger: .09 }, 1.3)
-        .from('.stage-text .st', { opacity: 0, y: 18, duration: 1.2, ease: 'power2.out', stagger: .2 }, 1.2);
+      // 1) curtains shiver, 2) warm light pours through the gap, 3) they sweep open in soft waves
+      tl.to([curL, curR], { x: function (i) { return i ? 6 : -6; }, duration: .18, ease: 'sine.inOut', yoyo: true, repeat: 3 }, 0)
+        .to('.curtain-glow', { opacity: 1, duration: .9, ease: 'power2.out' }, .45)
+        .to(curL, { scaleX: .16, skewY: -2, duration: 3.2, ease: 'power3.inOut' }, .6)
+        .to(curR, { scaleX: -.16, skewY: 2, duration: 3.2, ease: 'power3.inOut' }, .6)
+        .to([curL, curR], { skewY: 0, duration: 1.2, ease: 'elastic.out(1,.5)' }, 3.6)
+        .to('.valance', { yPercent: -12, duration: 3, ease: 'power2.inOut' }, .6)
+        .to('.curtain-glow', { opacity: 0, scale: 1.4, duration: 2.2, ease: 'power2.inOut' }, 1.6)
+        .add(function () { confetti('petals'); }, 1.4)
+        .add(function () { body.classList.add('names-in'); }, 2.9)
+        .from('.arch-frame', { opacity: 0, scale: .96, duration: 1.6, ease: 'power2.out' }, 1.0)
+        .from('.pillar', { opacity: 0, y: 40, duration: 1.6, ease: 'power3.out', stagger: .1 }, 1.1)
+        .from('.fountain', { opacity: 0, y: 30, duration: 1.6, ease: 'power3.out' }, 1.3)
+        .from('.garland .g, .cap-flowers', { opacity: 0, y: -16, duration: 1.4, ease: 'power2.out', stagger: .06 }, 1.4)
+        .from('.garland .r', { opacity: 0, scale: .5, duration: 1.1, ease: 'back.out(1.8)', stagger: .09 }, 1.7)
+        .from('.stage-text .st', { opacity: 0, y: -40, duration: 1.1, ease: 'power3.out', stagger: .2 }, 1.5);
     } else {
       [curL, curR].forEach(function (el, i) {
         el.style.transition = 'transform 2.6s ease-in-out';
         requestAnimationFrame(function () { el.style.transform = i ? 'scaleX(-.16)' : 'scaleX(.16)'; });
       });
+      setTimeout(function () { body.classList.add('names-in'); }, reduce ? 0 : 2000);
     }
   }
 
